@@ -55,6 +55,7 @@
 <ul>
 <li><strong>Kariyer kayıtları:</strong> takımın, sezonların, sonuçlar ve menajer adı olarak yazdığın ad, cihazdaki uygulama deposunda (IndexedDB) tutulur.</li>
 <li><strong>Ayarlar:</strong> dil, tema, görünüm, ses, rehber ve bildirim tercihleri cihazda tutulur.</li>
+<li><strong>Hata kayıtları:</strong> oyun beklenmedik bir hatayla karşılaşırsa hatanın kısa açıklaması, zamanı ve hangi ekranda olduğu cihazda tutulur (en fazla son 10 kayıt). Bunlar sadece oyunun aynı hatanın tekrarladığını anlaması içindir; hiçbir yere gönderilmez.</li>
 <li>Bu verilere biz erişemeyiz. Kariyerleri oyunun içinden silebilir, uygulamayı kaldırarak hepsini silebilirsin.</li>
 </ul>
 
@@ -62,7 +63,7 @@
 <p>Ayarlar › Yedekler’den bir kariyeri dosya olarak dışa aktarabilirsin. Dosya, Android’in paylaşım menüsünde senin seçtiğin yere (örneğin Drive, Dosyalar ya da bir mesaj) gider; bu, sadece sen istediğinde olur. Dosyanın gittiği hizmet kendi gizlilik kurallarına tabidir. İçe aktarma da sadece senin seçtiğin dosyayı okur.</p>
 
 <h2>Bildirimler</h2>
-<p>Oyun, telefonda planlanan kısa hatırlatmalar gösterebilir (örneğin transfer penceresi açıldığında). Bunlar cihazda oluşturulur, bir sunucudan gelmez. İzin (Android 13 ve sonrası) ilk sezondan sonra bir kez sorulur; her bildirim türünü Ayarlar’dan kapatabilirsin.</p>
+<p>Oyun, telefonda planlanan kısa hatırlatmalar gösterebilir (örneğin transfer penceresi açıldığında). Bunlar cihazda oluşturulur, bir sunucudan gelmez. İzin, oyunun ilk açılışında sorulmaz: ilk yarış haftası bittiğinde oyun içinde kısa bir açıklama çıkar; sadece kabul edersen Android’in izin penceresi açılır (Android 13 ve sonrası). Reddedersen oyun aynı şekilde çalışır; bildirimleri sonradan Ayarlar’dan açabilir, her türü ayrı ayrı kapatabilirsin. Hatırlatmalar birkaç dakika gecikebilir.</p>
 
 <h2>Android izinleri</h2>
 <table>
@@ -70,7 +71,7 @@
 <tbody>
 <tr><td>İnternet</td><td>Oyunun altyapısının standart izni. Oyun bununla veri göndermez; sadece ana menüdeki sosyal medya bağlantılarına dokunduğunda ilgili uygulama ya da tarayıcı açılır.</td></tr>
 <tr><td>Bildirim gösterme</td><td>Yukarıdaki hatırlatmalar için. Sadece izin verirsen.</td></tr>
-<tr><td>Tam zamanlı alarm, açılışta çalışma, cihazı uyanık tutma</td><td>Planlanan hatırlatmanın zamanında ve telefon yeniden başlatıldıktan sonra da gösterilebilmesi için (bildirim eklentisinin gerektirdiği izinler).</td></tr>
+<tr><td>Açılışta çalışma</td><td>Telefon yeniden başlatıldığında planlanmış tek hatırlatmayı yeniden kurmak için. Oyun tam zamanlı alarm kullanmaz ve cihazı uyanık tutmaz.</td></tr>
 </tbody>
 </table>
 

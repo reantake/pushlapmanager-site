@@ -55,6 +55,7 @@
 <ul>
 <li><strong>Career saves:</strong> your team, seasons, results and the name you type as the manager’s name are kept in the app’s storage on your device (IndexedDB).</li>
 <li><strong>Settings:</strong> language, theme, look, sound, guide and notification choices are kept on your device.</li>
+<li><strong>Error notes:</strong> if the game meets an unexpected error, a short description of it, when it happened and on which screen are kept on your device (the last 10 at most). They only let the game notice the same error coming back; they are never sent anywhere.</li>
 <li>We cannot access this data. You can delete careers inside the game, and uninstalling the app deletes all of it.</li>
 </ul>
 
@@ -62,7 +63,7 @@
 <p>In Settings › Backups you can export a career as a file. The file goes where you choose in Android’s share menu (for example Drive, Files or a message), and only when you ask for it. The service you send it to follows its own privacy rules. Import only reads the file you pick.</p>
 
 <h2>Notifications</h2>
-<p>The game can show short reminders planned on the phone (for example when the transfer window opens). They are created on your device, not sent from a server. The permission (Android 13 and later) is asked once, after the first season, and each kind of reminder can be turned off in Settings.</p>
+<p>The game can show short reminders planned on the phone (for example when the transfer window opens). They are created on your device, not sent from a server. The permission is not asked when the game first opens: after your first race week the game shows a short explanation, and Android’s permission dialog opens only if you agree (Android 13 and later). If you say no, the game works the same; you can turn reminders on later in Settings, and each kind can be turned off. A reminder may come a few minutes late.</p>
 
 <h2>Android permissions</h2>
 <table>
@@ -70,7 +71,7 @@
 <tbody>
 <tr><td>Internet</td><td>A standard permission of the app’s framework. The game sends no data with it; it is only used when you tap a social media link on the main menu, which opens that app or your browser.</td></tr>
 <tr><td>Show notifications</td><td>For the reminders above. Only if you allow it.</td></tr>
-<tr><td>Exact alarms, run at startup, keep the device awake</td><td>So that a planned reminder is shown on time, also after the phone restarts (permissions required by the notification plugin).</td></tr>
+<tr><td>Run at startup</td><td>To set the one planned reminder again after the phone restarts. The game uses no exact alarms and does not keep the device awake.</td></tr>
 </tbody>
 </table>
 
