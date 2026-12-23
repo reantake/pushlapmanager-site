@@ -12,8 +12,8 @@ yayınlanır; `CNAME` özel alan adını, `.nojekyll` dosyaların olduğu gibi s
 
 Çerez, analitik ya da izleme kodu yoktur. Yazı tipleri Barlow ve Barlow Condensed (SIL Open Font License 1.1,
 `assets/fonts/OFL-Barlow.txt`), sitenin içinde sunulur. Gizlilik politikasında "Reklamlar ve
-uygulama içi satın almalar" bölümü 22 Aralık 2026'da açıldı (AdMob, UMP, Play Faturalandırma); oyundaki bir kütüphane ya
-da izin değişirse iki dilde de güncellenir, "Son güncelleme" tarihi de değişir.
+uygulama içi satın almalar" bölümü 22 Aralık 2026'da açıldı (AdMob, UMP, Play Faturalandırma); oyundaki bir kütüphane,
+izin ya da oyunun reklam kartı değişirse iki dilde de güncellenir, "Son güncelleme" tarihi de değişir.
 
 ## app-ads.txt (henüz yok)
 
