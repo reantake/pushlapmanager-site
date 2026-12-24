@@ -2,7 +2,7 @@
 
 PushLap Manager'ın tanıtım sitesi: sade HTML ve CSS, derleme adımı yok. GitHub Pages'te `main` dalının kökünden
 yayınlanır; `CNAME` özel alan adını, `.nojekyll` dosyaların olduğu gibi sunulmasını sağlar. Kökteki her dosya
-(ileride `app-ads.txt` gibi) `https://pushlapmanager.com/<dosya>` adresinden sunulur.
+(`app-ads.txt` gibi) `https://pushlapmanager.com/<dosya>` adresinden sunulur.
 
 | Sayfa | Türkçe | English |
 | --- | --- | --- |
@@ -15,8 +15,7 @@ yayınlanır; `CNAME` özel alan adını, `.nojekyll` dosyaların olduğu gibi s
 uygulama içi satın almalar" bölümü 22 Aralık 2026'da açıldı (AdMob, UMP, Play Faturalandırma); oyundaki bir kütüphane,
 izin ya da oyunun reklam kartı değişirse iki dilde de güncellenir, "Son güncelleme" tarihi de değişir.
 
-## app-ads.txt (henüz yok)
+## app-ads.txt
 
-AdMob yayıncı kimliği (`pub-…`) belli olunca kökte `app-ads.txt` adıyla tek satırlık bir dosya açılır; satırı AdMob verir
-(AdMob › Uygulamalar › app-ads.txt). Adresi `https://pushlapmanager.com/app-ads.txt` olur. Kimlik gelmeden dosya
-eklenmez.
+Yayında: `https://pushlapmanager.com/app-ads.txt`. Tek satırdır, AdMob yayıncı kimliğini taşır (AdMob › Uygulamalar ›
+app-ads.txt). Yayıncı kimliği değişirse ya da başka bir reklam ağı eklenirse satırlar güncellenir.
