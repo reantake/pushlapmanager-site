@@ -1,0 +1,1 @@
+import{r as e,t}from"./jsx-runtime-CmdgCjZT.js";import{l as n}from"./index-Dn7eYWAR.js";var r=t();function i(){return e(e=>e.screen===`res`?e.career?.round:void 0)===3?(0,r.jsx)(n,{at:`third`}):null}export{i as t};
