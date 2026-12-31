@@ -37,7 +37,7 @@
 <article class="doc"><div class="wrap">
 <h1>Privacy Policy</h1>
 <p class="updated">Last updated: 31 December 2026</p>
-<p>This policy explains in plain words what happens to your data in the PushLap Manager game for Android (“the game”) and on the pushlapmanager.com website. In short: the game needs no account, your careers and settings stay on your own device, and we run no server. The game has ads shown by Google and optional purchases through Google Play; the ads are not personalised, but Google collects some data from your device to show them. Which data that is, and your choices, are set out below.</p>
+<p>This policy explains in plain words what happens to your data in the PushLap Manager game for Android (“the game”) and on the pushlapmanager.com website. In short: the game needs no account, your careers and settings stay on your own device, and we run no server. The game has ads shown by Google and optional purchases through Google Play; the ads are not personalised, but Google collects some data from your device to show them. In addition, only if you agree, Google Analytics is used to see in total numbers how the game is played. Which data that is, and your choices, are set out below.</p>
 
 <h2>Data controller</h2>
 <p>NC YENİ MEDYA TEKNOLOJİ HİZMETLERİ BİLİŞİM İNTERNET YAYINCILIK TİCARET LİMİTED ŞİRKETİ<br>Email: <a href="mailto:destek@pushlapmanager.com">destek@pushlapmanager.com</a></p>
@@ -45,9 +45,9 @@
 <h2>What we do not collect</h2>
 <ul>
 <li>There is no account, sign-up or sign-in; no name, email or phone number is asked for.</li>
-<li>There is no separate analytics or crash reporting tool in the game. What Google AdMob collects to show ads is listed under “Ads and in-app purchases”.</li>
+<li>There is no crash reporting tool in the game. <a href="#analytics">In-game analytics</a> is off by default and does not start until you agree. What Google AdMob collects to show ads is listed under “Ads and in-app purchases”.</li>
 <li>The game does not access your location, contacts, camera, microphone or photos.</li>
-<li>Your careers, manager’s name and settings are not sent over the internet; fonts, sounds and game data are inside the app. The game also works offline; no ads are shown then.</li>
+<li>Your career saves and the names you type in the game (manager, team, track, save) are not sent over the internet; fonts, sounds and game data are inside the app. The game also works offline; no ads are shown then.</li>
 </ul>
 
 <h2>Data that stays on your device</h2>
@@ -56,7 +56,8 @@
 <li><strong>Settings:</strong> language, theme, look, sound, guide and notification choices are kept on your device.</li>
 <li><strong>Error notes:</strong> if the game meets an unexpected error, a short description of it, when it happened and on which screen are kept on your device (the last 10 at most). They only let the game notice the same error coming back; they are never sent anywhere.</li>
 <li><strong>Ad counters and purchases:</strong> when the last ad was shown, how many were watched that day and the products you bought are kept on your device, so what you bought also works offline.</li>
-<li><strong>Gold and looks:</strong> the gold you earn by playing, the gold you spend and the looks you own are kept on your device; they are not sent to us.</li>
+<li><strong>Gold and looks:</strong> the gold you earn by playing, the gold you spend and the looks you own are kept on your device. Only if you agreed to in-game analytics, what gold was spent on and which look was bought are recorded there.</li>
+<li><strong>Your analytics choice:</strong> whether you agreed, and which events were sent (so that none is counted twice), are kept on your device.</li>
 <li>We cannot access this data. You can delete careers inside the game, and uninstalling the app deletes all of it.</li>
 </ul>
 
@@ -66,20 +67,22 @@
 <tbody>
 <tr><td>IP address, advertising ID and other device identifiers, ad interactions, diagnostic information (ads)</td><td>To show the ad, limit how often you see it, measure ads and prevent abuse</td><td>Offering the game for free with ads that work properly, which we consider a legitimate interest. Your consent where the law asks for it.</td></tr>
 <tr><td>IP address and basic device information (region check)</td><td>To learn whether Google’s consent form is required where you are</td><td>Following the consent rules.</td></tr>
+<tr><td>In-game events, the analytics ID on your device, device and app information, approximate location (in-game analytics)</td><td>To see in total numbers how the game is played and to improve it</td><td>Your consent. It is optional and you can withdraw it at any time.</td></tr>
 <tr><td>Purchase details (product, status, order)</td><td>To unlock what you bought, for refunds and support</td><td>The purchase contract with you and the legal duties that come with it.</td></tr>
 <tr><td>Emails you send us</td><td>To answer your question or request</td><td>Handling your request and our legal duty to answer applications.</td></tr>
 </tbody>
 </table>
 <p>The bases are summarised here in plain words; if the legal assessment changes, we update this table.</p>
-<p><strong>How it is collected:</strong> ad data automatically, by Google’s library in the app, when an ad is requested; purchase details through Google Play; emails electronically, when you write to us.</p>
+<p><strong>How it is collected:</strong> ad data automatically, by Google’s library in the app, when an ad is requested; analytics data, only if you agreed, by Google’s analytics library in the app; purchase details through Google Play; emails electronically, when you write to us.</p>
 
 <h2 id="transfers">Who the data may be passed to, and where</h2>
 <ul>
 <li><strong>Google (AdMob, UMP, Google Play):</strong> for ads, ad consent and purchases. Google may share ad data with its advertising partners under its own rules.</li>
+<li><strong>Google (Google Analytics for Firebase):</strong> only if you agreed, for in-game analytics. Google processes this data on our behalf.</li>
 <li><strong>Our email provider:</strong> to carry and store the emails you send us.</li>
 <li><strong>Public authorities:</strong> if the law requires it.</li>
 </ul>
-<p>Google also has servers outside Türkiye, so your ad data <strong>may be transferred abroad</strong>.</p>
+<p>Google also has servers outside Türkiye, so your ad and analytics data <strong>may be transferred abroad</strong>.</p>
 
 <h2>Save file (export and import)</h2>
 <p>In Settings › Saves you can export a career as a file. The file goes where you choose in Android’s share menu (for example Drive, Files or a message), and only when you ask for it. The service you send it to follows its own privacy rules. Import only reads the file you pick.</p>
@@ -92,8 +95,8 @@
 <table>
 <thead><tr><th>Permission</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Internet and network state</td><td>To load ads and the ad consent form. The game does not send your career data.</td></tr>
-<tr><td>Advertising ID (AD_ID) and Android’s ad services</td><td>For Google AdMob to show and measure ads and prevent abuse. You can delete the advertising ID in Android’s settings.</td></tr>
+<tr><td>Internet and network state</td><td>To load ads and the ad consent form and, if you agreed, to send analytics information. The game does not send your career data.</td></tr>
+<tr><td>Advertising ID (AD_ID) and Android’s ad services</td><td>For Google AdMob to show and measure ads and prevent abuse. In-game analytics does not use the advertising ID. You can delete the advertising ID in Android’s settings.</td></tr>
 <tr><td>Google Play Billing</td><td>For the optional purchases in the Shop.</td></tr>
 <tr><td>Show notifications</td><td>For the reminders above. Only if you allow it.</td></tr>
 <tr><td>Run at startup</td><td>To set the one planned reminder again after the phone restarts. The game uses no exact alarms.</td></tr>
@@ -106,9 +109,23 @@
 <li><strong>Google Play:</strong> you download the game from Google Play. Google processes data for its Play services under its own privacy policy. As the developer we only see aggregate statistics in Google Play Console (such as install counts) and anonymous crash information from users who agreed to share usage and diagnostics data.</li>
 <li><strong>Android backup:</strong> if Google backup is on for your device, Android may include the game’s data in its own backup. That backup is kept in your Google account and is not accessible to us.</li>
 <li><strong>Google AdMob, Google UMP and Google Play Billing:</strong> for ads, ad consent and purchases. Details are in the next section.</li>
+<li><strong>Google Analytics for Firebase:</strong> only if you agreed, for <a href="#analytics">in-game analytics</a>.</li>
 <li><strong>Google Play review card:</strong> the game may open Google Play’s own rating card. The card belongs to Google; the game does not see your rating or review.</li>
 <li>Apart from these, the game uses no third-party services.</li>
 </ul>
+
+<h2 id="analytics">In-game analytics (Google Analytics)</h2>
+<p>We want to see in total numbers how the game is played: which team is chosen most, where players stop, what gold is spent on. The aim is not to follow individual people. Google Analytics for Firebase is used for this.</p>
+<p><strong>It is optional and off by default.</strong> The game asks once, after your first main race. If you do not agree, no analytics data is sent, the question does not come back and the game works the same. There is no reward for agreeing. What you did before agreeing is not sent later; only the team, mode and difficulty of the career open at that moment are sent once.</p>
+<p><strong>What is collected if you agree:</strong></p>
+<ul>
+<li>game events: a career starting and ending, the result range of the first main race, the end of a season and the team’s position, a finished story chapter, a change of team, what gold was spent on and how much, a look bought, the shop opened, a rewarded ad watched, the “Share” button tapped, your own track created,</li>
+<li>with each event: the game’s language, look, race speed, version, and whether it is a trial or a release build,</li>
+<li>what Google’s library adds by itself: a random analytics ID (app instance ID), phone model, Android version, language, approximate location estimated from the IP address, the first opening of the app, sessions and time in the app, app updates, in-app purchase and ad interaction events.</li>
+</ul>
+<p><strong>What is not sent:</strong> your manager’s name, the names you give to your team, track or save, and your save file. The advertising ID is not collected for analytics, and the data is not used to personalise ads. This choice is separate from ad consent.</p>
+<p><strong>Who processes it and for how long:</strong> Google processes the data on our behalf; it is sent over an encrypted connection (TLS) and may be kept on servers in other countries (<a href="#transfers">transfers</a>). Data tied to the analytics ID is kept in Google Analytics for 14 months at most; total numbers may stay longer. How Google uses data is explained <a href="https://policies.google.com/technologies/partner-sites?hl=en">on this page</a>.</p>
+<p id="analytics-off"><strong>How to turn it off:</strong> set “In-game analytics” to “Off” under Settings › Privacy. Collection stops at once and the analytics ID on your device is reset. Turning it off does not affect what was done before.</p>
 
 <h2 id="ads">Ads and in-app purchases</h2>
 <h3>Ads (Google AdMob)</h3>
@@ -147,7 +164,7 @@
 <li>ask for compensation if you suffer damage because it was processed unlawfully.</li>
 </ul>
 <p>If the EU General Data Protection Regulation (GDPR) applies to you, you also have the rights of access, correction, deletion, restriction and portability, to object to processing and to withdraw your consent.</p>
-<p><strong>How to apply:</strong> email <a href="mailto:destek@pushlapmanager.com">destek@pushlapmanager.com</a> and say what you ask for. If we need to identify you, we only ask for what is needed for that. We answer within 30 days, free of charge; if the request causes a separate cost, the fee set by law may apply. The only data we usually hold is the emails you send us. The data collected for ads is held by Google; for that data you can also use Google’s privacy settings and policy. If our answer is not enough, you can complain to the Personal Data Protection Board in Türkiye or, in the EU, to the data protection authority of your country.</p>
+<p><strong>How to apply:</strong> email <a href="mailto:destek@pushlapmanager.com">destek@pushlapmanager.com</a> and say what you ask for. If we need to identify you, we only ask for what is needed for that. We answer within 30 days, free of charge; if the request causes a separate cost, the fee set by law may apply. The only data we usually hold is the emails you send us. The data collected for ads and analytics is held by Google; for that data you can also use Google’s privacy settings and policy. If our answer is not enough, you can complain to the Personal Data Protection Board in Türkiye or, in the EU, to the data protection authority of your country.</p>
 
 <h2>Children</h2>
 <p>The game is not directed at children under 13. Ads in the game are rated “PG” (parental guidance) at most. If we learn that a child under 13 has sent us data by email, we delete it.</p>
